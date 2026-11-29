@@ -1,6 +1,6 @@
 cask "actor" do
-  version "2.9.0,513"
-  sha256 "f6f644779c86a1017496437c95449691563e0d6cab354e424e21ca54cefc611a"
+  version "2.9.1,521"
+  sha256 "28c9792db938107baa67d9b57aad3c3abaefac07d97e56f83edae42d92780de7"
 
   url "https://github.com/Stillmake/releases/releases/download/actor-#{version.csv.first}-#{version.csv.second}/Actor.dmg"
   name "Actor"
