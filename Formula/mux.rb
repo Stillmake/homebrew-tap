@@ -3,26 +3,26 @@ class Mux < Formula
   homepage "https://github.com/stillmake/mux"
   license "MIT"
   depends_on "tmux"
-  version "0.2.5"
+  version "0.2.6"
 
   on_macos do
     on_arm do
       url "https://github.com/stillmake/mux/releases/download/v#{version}/mux_#{version}_darwin_arm64.tar.gz"
-      sha256 "a781550f38f6ed957968c8b7d7aa0eed4e923ca1a2fd03f509fd37694b458432"
+      sha256 "92508aa61d011be9f2a85b3e380b2206ec6eb15e69b6a57af90575b735927661"
     end
     on_intel do
       url "https://github.com/stillmake/mux/releases/download/v#{version}/mux_#{version}_darwin_amd64.tar.gz"
-      sha256 "91d5207c1cc1db9fc13fd0ff4d67d455342bb7fb3214f81130053b9b0e0ed53d"
+      sha256 "c8065dc666d856660be9ebf41a9a7c2b403fadc85a28bd231c07a90d1a7261c8"
     end
   end
   on_linux do
     on_arm do
       url "https://github.com/stillmake/mux/releases/download/v#{version}/mux_#{version}_linux_arm64.tar.gz"
-      sha256 "b0bf9762fb0cd7a1a0e422f60a8e0e186a80a4bcf8b50c3a7124b9d68619958f"
+      sha256 "bf9f17a8f590d89a920f14cac0c429936b309b25c1836777e11c099d2f2f83b0"
     end
     on_intel do
       url "https://github.com/stillmake/mux/releases/download/v#{version}/mux_#{version}_linux_amd64.tar.gz"
-      sha256 "f354463315e04458906458b8882fa74723fbdcf8b1688256b03b07d65c8e435c"
+      sha256 "8ed2d5dcb9a37819e5708847bbc6aef9849a6daa0df00c9e3ef0acc44ebf6422"
     end
   end
 
