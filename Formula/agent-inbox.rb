@@ -1,26 +1,26 @@
 class AgentInbox < Formula
   desc "Lightweight asynchronous mailboxes for coordinating terminal agents"
   homepage "https://github.com/stillmake/agent-inbox"
-  version "0.1.5"
+  version "0.1.6"
 
   on_macos do
     on_arm do
       url "https://github.com/stillmake/agent-inbox/releases/download/v#{version}/agent-inbox_v#{version}_darwin_arm64.tar.gz"
-      sha256 "e78dd8c5cf4abcf8a1b6a8940134f17c11405a80044a28487de455b53265818c"
+      sha256 "930925c2e9c36d6238662f37be783a86c142ea9d2b7905270b819245d94a230c"
     end
     on_intel do
       url "https://github.com/stillmake/agent-inbox/releases/download/v#{version}/agent-inbox_v#{version}_darwin_amd64.tar.gz"
-      sha256 "22fee66c1622c1a7c32f4b2869966f39d89464bbb3fe5dedb1d3f53f36b1db2a"
+      sha256 "2580afe797bb1948946f643e096b4004b995d2dd0d18e701d6aab06f88fe4f12"
     end
   end
   on_linux do
     on_arm do
       url "https://github.com/stillmake/agent-inbox/releases/download/v#{version}/agent-inbox_v#{version}_linux_arm64.tar.gz"
-      sha256 "0dfe0264b818106daaef39b58978e200111817884973eb49e218fe358051073a"
+      sha256 "1639f036a9fa5bee0f43f960297cd3b31e95152454789ec6d82bd23e53fc9967"
     end
     on_intel do
       url "https://github.com/stillmake/agent-inbox/releases/download/v#{version}/agent-inbox_v#{version}_linux_amd64.tar.gz"
-      sha256 "fd1ae1d4f15fa6cf20dc5563a3058765dc7601b30b899e1b704eecbc98d32444"
+      sha256 "1919d9f16c5aa22f42ba119fb6553e2dbbe4d1370e9224695cb5fa530c695c40"
     end
   end
 
