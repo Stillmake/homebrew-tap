@@ -1,6 +1,6 @@
 cask "overtone" do
-  version "1.0.0,1"
-  sha256 "439ca200db9f672b2f556161ad9a007b62bad7891e2008c1b12a77f7afc7c336"
+  version "1.0.1,1"
+  sha256 "e33a8b0d4e6e41ce2573ef1b6975b163ea0ed9e5fca11404595e2cf0fd1de17c"
 
   url "https://github.com/Stillmake/releases/releases/download/overtone-#{version.csv.first}-#{version.csv.second}/Overtone.dmg"
   name "Overtone"
