@@ -1,6 +1,6 @@
 cask "moof" do
-  version "1.1.4,50"
-  sha256 "55f2d4dbe972a1f53144da1ad18cc4fb240d69f8052a581be3ae75345e4c4933"
+  version "1.1.5,53"
+  sha256 "514316e0f3acae6cfe48a0a0645dd94ecd48cd73e84cf6c891324ea4b64e5451"
 
   url "https://github.com/Stillmake/releases/releases/download/moof-#{version.csv.first}-#{version.csv.second}/Moof.dmg"
   name "Moof"
